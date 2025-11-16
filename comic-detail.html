@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ComicVerse Hub — Detail</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&family=Bangers&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="marvel">
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="index.html"><span class="logo-icon">CV</span> ComicVerse Hub</a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="browse.html">Browse</a>
+        <a href="cart.html" id="nav-cart-3">Cart <span class="badge cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container detail-page">
+    <div class="detail-grid">
+      <div class="detail-media">
+        <div class="cover-card">
+          <img id="detail-cover" src="" alt="Comic cover">
+        </div>
+      </div>
+
+      <div class="detail-info">
+        <h1 id="detail-title">Title</h1>
+        <p class="meta" id="detail-publisher">Publisher • Date</p>
+        <p class="price large" id="detail-price">$0.00</p>
+
+        <div class="detail-actions">
+          <label>Qty <input id="qty" type="number" min="1" value="1"></label>
+          <button id="add-to-cart" class="btn btn-primary"><span class="material-icons">add_shopping_cart</span> Add to Cart</button>
+          <button id="buy-now" class="btn btn-ghost">Buy Now</button>
+        </div>
+
+        <h3>Synopsis</h3>
+        <p id="detail-synopsis"></p>
+
+        <h4>Creators</h4>
+        <p id="detail-creators"></p>
+      </div>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© ComicVerse Hub</p>
+    </div>
+  </footer>
+
+  <script src="comics.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ComicVerse Hub — Home</title>
+
+  <!-- Fonts + Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&family=Bangers&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="marvel">
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="index.html"><span class="logo-icon">CV</span> ComicVerse Hub</a>
+
+      <nav class="main-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="browse.html">Browse</a>
+        <a href="cart.html" id="nav-cart">Cart <span class="badge cart-count">0</span></a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="theme-toggle" class="btn-icon" title="Switch theme"><span class="material-icons">palette</span></button>
+        <button id="mobile-menu-btn" class="btn-icon mobile-only" title="Menu"><span class="material-icons">menu</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- animated diagonal neon grid background sits behind hero -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+
+      <div class="hero-inner container">
+        <div class="hero-left">
+          <h1 class="hero-title">Dive into the <span class="accent">Action</span></h1>
+          <p class="hero-sub">New releases, iconic universes, and indie gems — beautifully presented.</p>
+          <div class="hero-cta">
+            <a href="browse.html" class="btn btn-primary">Browse Catalog</a>
+            <a href="browse.html?filter=publisher:Marvel" class="btn btn-outline">Marvel Picks</a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="carousel" id="home-carousel" aria-roledescription="carousel"></div>
+          <div class="carousel-controls">
+            <button id="carousel-prev" class="btn-icon" title="Prev"><span class="material-icons">chevron_left</span></button>
+            <button id="carousel-next" class="btn-icon" title="Next"><span class="material-icons">chevron_right</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container features">
+      <h2 class="section-title">New Releases</h2>
+      <div class="card-row" id="new-releases" aria-live="polite"></div>
+
+      <h2 class="section-title">Popular Series</h2>
+      <div class="card-row" id="popular-series"></div>
+
+      <h2 class="section-title">Publisher Spotlights</h2>
+      <div class="publisher-grid" id="publisher-spotlights"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© ComicVerse Hub. Theme inspired by major publishers.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <!-- Data & Logic -->
+  <script src="comics.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

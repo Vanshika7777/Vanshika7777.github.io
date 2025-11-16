@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ComicVerse Hub — Browse</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&family=Bangers&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="marvel">
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="index.html"><span class="logo-icon">CV</span> ComicVerse Hub</a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="browse.html" class="active">Browse</a>
+        <a href="cart.html" id="nav-cart-2">Cart <span class="badge cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container browse-page">
+    <section class="browse-controls">
+      <div class="control-row">
+        <select id="filter-publisher"><option value="all">All Publishers</option></select>
+        <select id="filter-genre"><option value="all">All Genres</option></select>
+        <input id="search-box" type="search" placeholder="Search title, character..." />
+        <select id="sort-by">
+          <option value="default">Sort: Featured</option>
+          <option value="price-asc">Price: Low → High</option>
+          <option value="title-asc">Title: A → Z</option>
+          <option value="date-desc">Newest First</option>
+        </select>
+      </div>
+    </section>
+
+    <section id="catalog" class="catalog-grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© ComicVerse Hub</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <script src="comics.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ComicVerse Hub — Cart</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&family=Bangers&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="marvel">
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="index.html"><span class="logo-icon">CV</span> ComicVerse Hub</a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="browse.html">Browse</a>
+        <a href="cart.html" class="active">Cart <span class="badge cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container cart-page">
+    <h1>Your Cart</h1>
+    <div id="cart-items" class="cart-list"></div>
+
+    <div class="cart-summary">
+      <div>
+        <p class="muted">Subtotal</p>
+        <p class="price large" id="cart-total">$0.00</p>
+      </div>
+      <div class="cart-actions">
+        <button id="checkout" class="btn btn-primary">Checkout</button>
+        <button id="clear-cart" class="btn btn-ghost">Clear Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© ComicVerse Hub</p>
+    </div>
+  </footer>
+
+  <script src="comics.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
